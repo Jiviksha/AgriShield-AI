@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="agrishield-banner.png"
+  <img src="agrishield-banner.png."
 alt="AgriShield AI-Powered Agricultural Assistant" width="100%">
 </p>
 #  AgriShield – AI-Powered Agricultural Assistant
