@@ -27,7 +27,7 @@ To support farmers through AI-assisted plant disease diagnosis and accessible ag
 4. Run the application using the appropriate development server.
 
 ##  Project Screenshots
-Screenshots will be added here.
+![AgriShield Homepage](screenshorts/homepage.png)
 
 ##  Important Notes
 - The AI diagnosis requires the backend API.
