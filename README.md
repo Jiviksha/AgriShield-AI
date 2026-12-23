@@ -1,5 +1,5 @@
 ![AgriShield Banner]
-(agrishield-banner.png.)
+(agrishield-banner.png.jpeg)
 #  AgriShield – AI-Powered Agricultural Assistant
 
 AgriShield is an AI-powered agricultural solution designed to help farmers identify plant leaf diseases, understand crop health risks, and receive preventive recommendations.
