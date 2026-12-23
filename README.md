@@ -1,13 +1,45 @@
-# AgriShield
-Tamil-first crop clinic: leaf photo, AI diagnosis, safe next steps.
+#  AgriShield – AI-Powered Agricultural Assistant
 
-## Run
-1. Get an API key from the Anthropic console.
-2. Import this repo into Vercel and set `ANTHROPIC_API_KEY`.
-3. Deploy. To run locally: `npx vercel dev`.
+AgriShield is an AI-powered agricultural solution designed to help farmers identify plant leaf diseases, understand crop health risks, and receive preventive recommendations.
 
-## Notes
-- The diagnosis needs the `/api` function, so static hosts such as InfinityFree cannot run it.
-- Map points are sample data.
-- The API route has no rate limit. Add one and set a spend limit before sharing widely.
-- Library text and AI results are not expert-verified.
+##  Project Objective
+To support farmers through AI-assisted plant disease diagnosis and accessible agricultural guidance.
+
+##  Key Features
+-  Plant leaf image-based disease detection.
+-  AI-powered agricultural assistance.
+-  Crop health risk assessment.
+-  Weather-based safety recommendations.
+-  Preventive measures and treatment guidance.
+-  Farm impact information.
+
+##  Technologies Used
+- HTML
+- CSS
+- JavaScript
+- Node.js
+- Anthropic Claude API
+
+##  Setup and Execution
+1. Clone this repository.
+2. Install the required dependencies.
+3. Configure the `ANTHROPIC_API_KEY` environment variable securely.
+4. Run the application using the appropriate development server.
+
+##  Project Screenshots
+Screenshots will be added here.
+
+##  Important Notes
+- The AI diagnosis requires the backend API.
+- Sample map data is used.
+- AI-generated recommendations should be verified before practical agricultural use.
+
+##  Developer
+**Jiviksha**
+
+AI & Machine Learning Student
+
+GitHub: https://github.com/Jiviksha
+
+---
+*Building smarter agricultural solutions through AI.*
