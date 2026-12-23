@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AgriShield</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>AgriShield</h1><button id="languageButton">தமிழ்</button></header>
+<main>
+  <section id="home">
+    <h2 data-ta="உங்கள் பயிருக்கு என்ன ஆனது?">What is wrong with your crop?</h2>
+    <p data-ta="ஒரு இலையின் தெளிவான படம் எடுக்கவும்.">Take a clear photo of one leaf.</p>
+    <a class="primary" href="#scan" data-ta="இலையை சோதிக்க">Check a leaf</a>
+  </section>
+  <section id="scan">
+    <video id="camera" autoplay playsinline muted hidden></video>
+    <img id="preview" alt="Selected leaf" hidden>
+    <button id="cameraButton" data-ta="கேமராவைத் திற">Open camera</button>
+    <button id="captureButton" data-ta="படம் எடு" hidden>Take photo</button>
+    <label data-ta="அல்லது படத்தைத் தேர்வு செய்க">Or choose a photo</label>
+    <input id="fileInput" type="file" accept="image/*">
+    <button id="diagnoseButton" class="primary" data-ta="நோயைக் கண்டறி" disabled>Diagnose leaf</button>
+  </section>
+  <section id="result">
+    <div id="resultText" class="card">No diagnosis yet. Scan a leaf first.</div>
+    <button id="speakButton" data-ta="சத்தமாகப் படி">Read aloud</button>
+  </section>
+  <section id="map">
+    <p data-ta="மாதிரித் தரவு">Sample data, not real outbreak reports.</p>
+    <div id="mapCanvas"></div>
+  </section>
+  <section id="library"><div id="treatmentList"></div></section>
+  <section id="assistant">
+    <div id="chatLog" aria-live="polite"></div>
+    <form id="chatForm"><input id="chatInput" aria-label="Your question" required maxlength="500"><button data-ta="கேள்">Ask</button></form>
+  </section>
+</main>
+<nav>
+  <a href="#home" data-ta="முகப்பு">Home</a><a href="#scan" data-ta="சோதனை">Scan</a><a href="#result" data-ta="முடிவு">Result</a>
+  <a href="#map" data-ta="வரைபடம்">Map</a><a href="#library" data-ta="சிகிச்சை">Library</a><a href="#assistant" data-ta="உதவி">Ask</a>
+</nav>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
